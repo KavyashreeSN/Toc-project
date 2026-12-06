@@ -47,6 +47,10 @@ input:focus{outline:none;border-color:var(--cy);box-shadow:0 0 0 3px #22d3ee22}
 .trace span{border:1px solid var(--line);padding:3px 9px;font:12px var(--mono);border-radius:2px}.trace span.dead{border-color:var(--bad);color:var(--bad)}
 .scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}
 th{font:11px var(--mono);letter-spacing:.14em;color:var(--mute);text-transform:uppercase;font-weight:500}
+.field{display:block;font:11px var(--mono);color:var(--mute);margin-bottom:12px}.field input{width:100%;margin-top:7px}
+.comparison{line-height:2}.analytics{display:grid;grid-template-columns:repeat(5,minmax(70px,1fr));gap:8px;margin-top:14px}
+.metric{border:1px solid var(--line);padding:12px;text-align:center}.metric b{display:block;color:var(--cy);font-size:20px}.metric span{font:10px var(--mono);color:var(--mute)}
+.frequent{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .node circle{fill:#0b1a2b;stroke:#3a5473;stroke-width:1.4;transition:.2s}.node text{fill:var(--text);font:9px var(--mono);text-anchor:middle;dominant-baseline:central}
 .node.final circle.out{stroke:var(--ok)}.node.final circle.in{fill:none}
 .node.active circle.out{fill:var(--cy);stroke:#fff;filter:drop-shadow(0 0 6px var(--cy))}.node.active text{fill:#03141a;font-weight:700}

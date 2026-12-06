@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CommandFlow</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="app">
@@ -58,9 +58,29 @@
       <h2>Pattern table</h2>
       <div id="regex" class="scroll"></div>
     </section>
+
+    <section class="card wide">
+      <h2>AI vs Regex Comparison</h2>
+      <div id="comparison" class="comparison muted">Send a command to compare recognition sources.</div>
+    </section>
+
+    <section class="card">
+      <h2>Regex Playground</h2>
+      <label class="field">Regular expression<input id="regex-pattern" value="^(check|show)\\s+(my\\s+)?(balance|result)$"></label>
+      <label class="field">Test string<input id="regex-text" value="check my balance"></label>
+      <button class="btn" id="regex-test">Test pattern</button>
+      <div id="regex-output" class="result muted"></div>
+    </section>
+
+    <section class="card">
+      <h2>Recognition Analytics</h2>
+      <button class="btn ghost" id="reset-session">Reset conversation</button>
+      <div id="analytics" class="analytics"></div>
+    </section>
   </div>
 </div>
-<script src="js/automata.js"></script>
-<script src="js/app.js"></script>
+<script src="js/api.js"></script>
+<script src="automata.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
